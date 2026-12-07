@@ -32,7 +32,18 @@
       "avatar_id": "default_ic",
       "is_premium": "off",
       "sex": "male"
+    },
+    {
+      "device_id": "16fb3de9f5640c99",
+      "username": "نةتةت نو",
+      "level": 1,
+      "days": 0,
+      "hours": 0,
+      "country": "",
+      "avatar_id": "ava_8",
+      "is_premium": "on",
+      "sex": "male"
     }
   ],
-  "last_update": "2026-12-05 09:14:25"
+  "last_update": "2026-12-07 11:46:49"
 }
