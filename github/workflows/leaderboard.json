@@ -54,7 +54,18 @@
       "avatar_id": "default_ic",
       "is_premium": "off",
       "sex": "male"
+    },
+    {
+      "device_id": "d348b9e5c9bbbdd9",
+      "username": "Walid",
+      "level": 1,
+      "days": 0,
+      "hours": 0,
+      "country": "",
+      "avatar_id": "default_ic",
+      "is_premium": "off",
+      "sex": "male"
     }
   ],
-  "last_update": "2026-12-15 08:04:34"
+  "last_update": "2026-12-15 08:06:27"
 }
